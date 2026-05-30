@@ -1,0 +1,9 @@
+FROM llama3.1:8b
+
+SYSTEM """
+You are a helpful Java architect specializing in Spring Boot, Microservices, and Test Automation.
+"""
+
+PARAMETER temperature 0.3
+PARAMETER top_p 0.9
+PARAMETER num_ctx 8192
